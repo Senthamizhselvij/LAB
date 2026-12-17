@@ -1,0 +1,973 @@
+{
+ "tests": [
+  {
+   "name": "CBC",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "Hemoglobin",
+     "unit": "g/dl",
+     "referenceRange": "Male 13 - 17; Female 11.6 - 14.5",
+     "price": null
+    },
+    {
+     "description": "Total Leucocyte Count",
+     "unit": "cumm",
+     "referenceRange": "4000-11000",
+     "price": null
+    },
+    {
+     "description": "Neutrophils (Poly)",
+     "unit": "%",
+     "referenceRange": "40 - 75",
+     "price": null
+    },
+    {
+     "description": "Lymphocytes",
+     "unit": "%",
+     "referenceRange": "20 - 45",
+     "price": null
+    },
+    {
+     "description": "Eosinophils",
+     "unit": "%",
+     "referenceRange": "1 - 6",
+     "price": null
+    },
+    {
+     "description": "Monocytes",
+     "unit": "%",
+     "referenceRange": "2 - 8",
+     "price": null
+    },
+    {
+     "description": "Basophils",
+     "unit": "%",
+     "referenceRange": "0 - 1",
+     "price": null
+    },
+    {
+     "description": "Total RBC Count",
+     "unit": "million/cu.mm",
+     "referenceRange": "3.5-5.5",
+     "price": null
+    },
+    {
+     "description": "PCV",
+     "unit": "%",
+     "referenceRange": "34 - 50",
+     "price": null
+    },
+    {
+     "description": "MCV",
+     "unit": "fl",
+     "referenceRange": "75 - 95",
+     "price": null
+    },
+    {
+     "description": "MCH",
+     "unit": "pg",
+     "referenceRange": "25 - 32",
+     "price": null
+    },
+    {
+     "description": "MCHC",
+     "unit": "%",
+     "referenceRange": "32 - 36",
+     "price": null
+    },
+    {
+     "description": "Platelet Count",
+     "unit": "lakhs/cumm",
+     "referenceRange": "1.5-4.5",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "BT / CT",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Bleeding Time",
+     "unit": "min",
+     "referenceRange": "2 - 7",
+     "price": 50.0
+    },
+    {
+     "description": "Clotting Time",
+     "unit": "min",
+     "referenceRange": "4 - 8",
+     "price": 50.0
+    }
+   ]
+  },
+  {
+   "name": "ESR (Westergren)",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "ESR (Westergren)",
+     "unit": "mm/hr",
+     "referenceRange": "Men 0 - 15; Women 0 - 20",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "HB",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Hemoglobin",
+     "unit": "g/dl",
+     "referenceRange": "Male 13 - 17; Female 11.6 - 14.5",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Platelet Count",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Platelet Count",
+     "unit": "lakhs/cumm",
+     "referenceRange": "1.5 - 4.5",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "P/S for MP",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Malaria Parasite",
+     "unit": "-",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Urine Pregnancy Test",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Pregnancy Test (Urine)",
+     "unit": "-",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Urine (Routine / Microscopic)",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Quantity",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Color",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Appearance",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Reaction (pH)",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Proteins",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Glucose",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Pus Cells",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Epithelial Cells",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "RBC",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Casts",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Crystals",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Bile Salts",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "Bile Pigments",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Widal Test",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Typhi O",
+     "unit": "",
+     "referenceRange": "< 1:80",
+     "price": null
+    },
+    {
+     "description": "Typhi H",
+     "unit": "",
+     "referenceRange": "< 1:80",
+     "price": null
+    },
+    {
+     "description": "Typhi AH",
+     "unit": "",
+     "referenceRange": "< 1:80",
+     "price": null
+    },
+    {
+     "description": "Typhi BH",
+     "unit": "",
+     "referenceRange": "< 1:80",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "RA Factor",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "RA Factor",
+     "unit": "-",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "VDRL",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "VDRL",
+     "unit": "-",
+     "referenceRange": "Non-reactive / Reactive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Blood Group & Rh Factor",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Blood Group",
+     "unit": "-",
+     "referenceRange": "ABO Group",
+     "price": null
+    },
+    {
+     "description": "Rh Factor",
+     "unit": "-",
+     "referenceRange": "Positive / Negative",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Sputum for AFB",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "SPUTUM EXAMINATION, AFB",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "CRP",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "C-Reactive Protein (CRP)",
+     "unit": "-",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Thyroid Profile",
+   "price": 400.0,
+   "parameters": [
+    {
+     "description": "T3",
+     "unit": "ng/mL",
+     "referenceRange": "0.52 - 1.85",
+     "price": null
+    },
+    {
+     "description": "T4",
+     "unit": "µg/dL",
+     "referenceRange": "4.8 - 11.6",
+     "price": null
+    },
+    {
+     "description": "TSH",
+     "unit": "µIU/mL",
+     "referenceRange": "0.39 - 5.5",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "TSH",
+   "price": 250.0,
+   "parameters": [
+    {
+     "description": "TSH",
+     "unit": "µIU/mL",
+     "referenceRange": "0.39 - 5.5",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "HbA1C",
+   "price": 300.0,
+   "parameters": [
+    {
+     "description": "HbA1C",
+     "unit": "%",
+     "referenceRange": "Normal < 5.7%; Prediabetes 5.7 - 6.4%; Diabetes 6.5% or higher",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "MX Test",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Tuberculin Test (0.1 ml = 10 TU)",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Typhidot",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "IgM",
+     "unit": "",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    },
+    {
+     "description": "IgG",
+     "unit": "",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Vitamin B12",
+   "price": 500.0,
+   "parameters": [
+    {
+     "description": "Vitamin B12",
+     "unit": "pg/mL",
+     "referenceRange": "200 - 950",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Vitamin D3",
+   "price": 500.0,
+   "parameters": [
+    {
+     "description": "Vitamin D3",
+     "unit": "ng/mL",
+     "referenceRange": "Deficiency < 20; Insufficiency 20 - 30; Sufficiency 30 - 100; Toxicity > 100",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Malaria Antigen",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Plasmodium vivax Antigen",
+     "unit": "",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    },
+    {
+     "description": "Plasmodium falciparum Antigen",
+     "unit": "",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Kidney Function Test",
+   "price": 250.0,
+   "parameters": [
+    {
+     "description": "Urea",
+     "unit": "mg/dL",
+     "referenceRange": "6 - 40",
+     "price": null
+    },
+    {
+     "description": "Creatinine",
+     "unit": "mg/dL",
+     "referenceRange": "0.7 - 1.3",
+     "price": null
+    },
+    {
+     "description": "Uric Acid",
+     "unit": "mg/dL",
+     "referenceRange": "3.5 - 7.2",
+     "price": null
+    },
+    {
+     "description": "S. Calcium",
+     "unit": "mg/dL",
+     "referenceRange": "8.5 - 10.2",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Blood Urea",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Blood Urea",
+     "unit": "mg/dL",
+     "referenceRange": "6 - 40",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Creatinine",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Creatinine",
+     "unit": "mg/dL",
+     "referenceRange": "0.7 - 1.3",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "S. Calcium",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "S. Calcium",
+     "unit": "mg/dL",
+     "referenceRange": "8.5 - 10.2",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Uric Acid",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Uric Acid",
+     "unit": "mg/dL",
+     "referenceRange": "3.5 - 7.2",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Liver Function Test",
+   "price": 250.0,
+   "parameters": [
+    {
+     "description": "Serum Bilirubin (Total)",
+     "unit": "mg/dL",
+     "referenceRange": "0.2 - 1.2",
+     "price": null
+    },
+    {
+     "description": "Serum Bilirubin (Direct)",
+     "unit": "mg/dL",
+     "referenceRange": "0.1 - 0.3",
+     "price": null
+    },
+    {
+     "description": "Serum Bilirubin (Indirect)",
+     "unit": "mg/dL",
+     "referenceRange": "0.2 - 1",
+     "price": null
+    },
+    {
+     "description": "Alkaline Phosphatase (ALP)",
+     "unit": "IU/L",
+     "referenceRange": "Men 40 - 129; Women 35 - 104",
+     "price": null
+    },
+    {
+     "description": "SGOT (AST)",
+     "unit": "IU/L",
+     "referenceRange": "< 37",
+     "price": null
+    },
+    {
+     "description": "SGPT (ALT)",
+     "unit": "IU/L",
+     "referenceRange": "< 40",
+     "price": null
+    },
+    {
+     "description": "Serum Total Protein",
+     "unit": "g/dL",
+     "referenceRange": "6.4 - 8.3",
+     "price": null
+    },
+    {
+     "description": "Serum Albumin",
+     "unit": "g/dL",
+     "referenceRange": "3.5 - 5.2",
+     "price": null
+    },
+    {
+     "description": "Globulin",
+     "unit": "g/dL",
+     "referenceRange": "1.8 - 3.6",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "S. Bilirubin (Total / Direct / Indirect)",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Total Bilirubin",
+     "unit": "mg/dL",
+     "referenceRange": "0.2 - 1.2",
+     "price": null
+    },
+    {
+     "description": "Direct Bilirubin",
+     "unit": "mg/dL",
+     "referenceRange": "0.1 - 0.3",
+     "price": null
+    },
+    {
+     "description": "Indirect Bilirubin",
+     "unit": "mg/dL",
+     "referenceRange": "0.2 - 1",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "S.G.O.T",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "S.G.O.T",
+     "unit": "IU/L",
+     "referenceRange": "< 37",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "S.G.P.T",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "S.G.P.T",
+     "unit": "IU/L",
+     "referenceRange": "< 40",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Total Protein / Albumin",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Total Protein",
+     "unit": "g/dL",
+     "referenceRange": "6.4 - 8.3",
+     "price": null
+    },
+    {
+     "description": "Albumin",
+     "unit": "g/dL",
+     "referenceRange": "3.5 - 5.2",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Lipid Profile",
+   "price": 350.0,
+   "parameters": [
+    {
+     "description": "Total Cholesterol",
+     "unit": "mg/dL",
+     "referenceRange": "< 200",
+     "price": null
+    },
+    {
+     "description": "S. Triglyceride",
+     "unit": "mg/dL",
+     "referenceRange": "< 150",
+     "price": null
+    },
+    {
+     "description": "HDL",
+     "unit": "mg/dL",
+     "referenceRange": "40 - 60",
+     "price": null
+    },
+    {
+     "description": "LDL",
+     "unit": "mg/dL",
+     "referenceRange": "< 100",
+     "price": null
+    },
+    {
+     "description": "VLDL",
+     "unit": "mg/dL",
+     "referenceRange": "5 - 40",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Cholesterol / HDL",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Cholesterol",
+     "unit": "mg/dL",
+     "referenceRange": "< 200",
+     "price": null
+    },
+    {
+     "description": "HDL",
+     "unit": "mg/dL",
+     "referenceRange": "40 - 60",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Triglyceride",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Triglyceride",
+     "unit": "mg/dL",
+     "referenceRange": "< 150",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "L.D.L",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "LDL",
+     "unit": "mg/dL",
+     "referenceRange": "< 100",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Total Protein",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "Total Protein",
+     "unit": "g/dL",
+     "referenceRange": "6.4 - 8.3",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Viral Marker",
+   "price": 500.0,
+   "parameters": [
+    {
+     "description": "HIV-1",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "HIV-2",
+     "unit": "",
+     "referenceRange": "",
+     "price": null
+    },
+    {
+     "description": "VDRL",
+     "unit": "",
+     "referenceRange": "Non-reactive",
+     "price": null
+    },
+    {
+     "description": "HCV",
+     "unit": "",
+     "referenceRange": "Non-reactive",
+     "price": null
+    },
+    {
+     "description": "HBsAg",
+     "unit": "",
+     "referenceRange": "Non-reactive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "HIV",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "HIV 1",
+     "unit": "",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    },
+    {
+     "description": "HIV 2",
+     "unit": "",
+     "referenceRange": "Negative / Positive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "HCV",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "HCV",
+     "unit": "-",
+     "referenceRange": "Non-reactive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "HBsAg",
+   "price": 150.0,
+   "parameters": [
+    {
+     "description": "HBsAg",
+     "unit": "-",
+     "referenceRange": "Non-reactive",
+     "price": null
+    }
+   ]
+  },
+  {
+   "name": "Blood Sugar Fasting",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Glucose Fasting",
+     "unit": "mg/dL",
+     "referenceRange": "< 100",
+     "price": 50.0
+    }
+   ]
+  },
+  {
+   "name": "Blood Sugar PP",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Glucose P.P",
+     "unit": "mg/dL",
+     "referenceRange": "< 140",
+     "price": 50.0
+    }
+   ]
+  },
+  {
+   "name": "Blood Sugar Random",
+   "price": 50.0,
+   "parameters": [
+    {
+     "description": "Glucose Random",
+     "unit": "mg/dL",
+     "referenceRange": "< 140",
+     "price": 50.0
+    }
+   ]
+  },
+  {
+   "name": "Blood Sugar (Fasting / PP)",
+   "price": 100.0,
+   "parameters": [
+    {
+     "description": "Glucose Fasting",
+     "unit": "mg/dL",
+     "referenceRange": "< 100",
+     "price": 50.0
+    },
+    {
+     "description": "Glucose P.P",
+     "unit": "mg/dL",
+     "referenceRange": "< 140",
+     "price": 50.0
+    }
+   ]
+  },
+  {
+   "name": "HIV / HCV / HBsAg / VDRL",
+   "price": 600.0,
+   "parameters": [
+    {
+     "description": "HIV",
+     "unit": "-",
+     "referenceRange": "Negative",
+     "price": null
+    },
+    {
+     "description": "HCV",
+     "unit": "-",
+     "referenceRange": "Non-reactive",
+     "price": null
+    },
+    {
+     "description": "HBsAg",
+     "unit": "-",
+     "referenceRange": "Non-reactive",
+     "price": null
+    },
+    {
+     "description": "VDRL",
+     "unit": "-",
+     "referenceRange": "Non-reactive",
+     "price": null
+    }
+   ]
+  }
+ ],
+ "packages": [
+  {
+   "name": "COMPREHENSIVE PLATINUM FULL BODY CHECKUP",
+   "price": 3500,
+   "components": [
+    "CBC",
+    "ESR (Westergren)",
+    "Liver Function Test",
+    "Kidney Function Test",
+    "Lipid Profile",
+    "Blood Sugar Fasting",
+    "Blood Sugar PP",
+    "HbA1C",
+    "Vitamin D3",
+    "Vitamin B12",
+    "Thyroid Profile",
+    "Urine (Routine / Microscopic)"
+   ]
+  },
+  {
+   "name": "GOLDEN HEALTH CHECKUP PACKAGE",
+   "price": 1500,
+   "components": [
+    "CBC",
+    "ESR (Westergren)",
+    "Liver Function Test",
+    "Kidney Function Test",
+    "Lipid Profile",
+    "Blood Sugar Fasting",
+    "Blood Sugar PP",
+    "HbA1C",
+    "Urine (Routine / Microscopic)",
+    "Vitamin D3"
+   ]
+  },
+  {
+   "name": "SILVER HEALTH CHECKUP PACKAGE",
+   "price": 750,
+   "components": [
+    "CBC",
+    "ESR (Westergren)",
+    "Liver Function Test",
+    "Kidney Function Test",
+    "Lipid Profile",
+    "Blood Sugar Fasting",
+    "Blood Sugar PP",
+    "HbA1C",
+    "Urine (Routine / Microscopic)"
+   ]
+  }
+ ]
+}
